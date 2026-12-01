@@ -1,0 +1,50 @@
+{
+  "name": "projects/14077809222704250392",
+  "projectId": "14077809222704250392",
+  "title": "记帐能手 - iOS 极简记账 App",
+  "deviceType": "MOBILE",
+  "lastSyncTime": "2026-12-01T15:35:00+08:00",
+  "designSystem": {
+    "assetId": "14742712367037759192",
+    "name": "assets/14742712367037759192",
+    "displayName": "iOS HIG Minimalist Ledger"
+  },
+  "screens": {
+    "ledger": {
+      "id": "bfae2c77584d454691956cdc1bee0fd2",
+      "sourceScreen": "projects/14077809222704250392/screens/bfae2c77584d454691956cdc1bee0fd2",
+      "label": "账单明细",
+      "deviceType": "MOBILE",
+      "width": 780,
+      "height": 2324,
+      "canvasPosition": { "x": 0, "y": 0 }
+    },
+    "stats": {
+      "id": "16004e825e03484fad0342a32856bd38",
+      "sourceScreen": "projects/14077809222704250392/screens/16004e825e03484fad0342a32856bd38",
+      "label": "收支统计",
+      "deviceType": "MOBILE",
+      "width": 780,
+      "height": 2902,
+      "canvasPosition": { "x": 450, "y": 0 }
+    },
+    "budget": {
+      "id": "2d7188a2c5364b2493654337c423605a",
+      "sourceScreen": "projects/14077809222704250392/screens/2d7188a2c5364b2493654337c423605a",
+      "label": "预算与设置",
+      "deviceType": "MOBILE",
+      "width": 780,
+      "height": 2304,
+      "canvasPosition": { "x": 900, "y": 0 }
+    },
+    "quick-add": {
+      "id": "a47ec2c81c024335ae661065feb14038",
+      "sourceScreen": "projects/14077809222704250392/screens/a47ec2c81c024335ae661065feb14038",
+      "label": "记一笔",
+      "deviceType": "MOBILE",
+      "width": 780,
+      "height": 1768,
+      "canvasPosition": { "x": 1350, "y": 0 }
+    }
+  }
+}

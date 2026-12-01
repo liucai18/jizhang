@@ -1,0 +1,202 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+
+  --ios-bg-light: #f2f2f7;
+  --ios-bg-dark: #000000;
+  --ios-card-light: #ffffff;
+  --ios-card-dark: #1c1c1e;
+  --ios-secondary-light: #e5e5ea;
+  --ios-secondary-dark: #2c2c2e;
+  --ios-tertiary-light: #f3f3f8;
+  --ios-tertiary-dark: #2c2c2e;
+  --ios-ink-light: #000000;
+  --ios-ink-dark: #ffffff;
+  --ios-muted-light: #8e8e93;
+  --ios-muted-dark: #8e8e93;
+  --ios-sep-light: rgba(60, 60, 67, 0.12);
+  --ios-sep-dark: rgba(84, 84, 88, 0.48);
+  --ios-blue-light: #007aff;
+  --ios-blue-dark: #0a84ff;
+  --ios-green-light: #34c759;
+  --ios-green-dark: #30d158;
+  --ios-red-light: #ff3b30;
+  --ios-red-dark: #ff453a;
+  --ios-orange-light: #ff9500;
+  --ios-orange-dark: #ff9f0a;
+  --ios-indigo-light: #5856d6;
+  --ios-indigo-dark: #5e5ce6;
+  --ios-pink-light: #ff2d55;
+  --ios-pink-dark: #ff375f;
+  --ios-teal-light: #32ade6;
+  --ios-teal-dark: #64d2ff;
+  --ios-nav-light: rgba(249, 249, 251, 0.82);
+  --ios-nav-dark: rgba(28, 28, 30, 0.82);
+  --ios-studio-light: #e5e7eb;
+  --ios-studio-dark: #09090b;
+
+  --ios-bg: var(--ios-bg-light);
+  --ios-card: var(--ios-card-light);
+  --ios-secondary: var(--ios-secondary-light);
+  --ios-tertiary: var(--ios-tertiary-light);
+  --ios-ink: var(--ios-ink-light);
+  --ios-muted: var(--ios-muted-light);
+  --ios-sep: var(--ios-sep-light);
+  --ios-blue: var(--ios-blue-light);
+  --ios-green: var(--ios-green-light);
+  --ios-red: var(--ios-red-light);
+  --ios-orange: var(--ios-orange-light);
+  --ios-indigo: var(--ios-indigo-light);
+  --ios-pink: var(--ios-pink-light);
+  --ios-teal: var(--ios-teal-light);
+  --ios-nav: var(--ios-nav-light);
+  --ios-studio: var(--ios-studio-light);
+}
+
+:root:has(> head > meta[name='color-scheme'][content='dark']) {
+  color-scheme: dark;
+}
+
+:root:has(> head > meta[name='color-scheme'][content='light']) {
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name='color-scheme'][content='light'])) {
+    --ios-bg: var(--ios-bg-dark);
+    --ios-card: var(--ios-card-dark);
+    --ios-secondary: var(--ios-secondary-dark);
+    --ios-tertiary: var(--ios-tertiary-dark);
+    --ios-ink: var(--ios-ink-dark);
+    --ios-muted: var(--ios-muted-dark);
+    --ios-sep: var(--ios-sep-dark);
+    --ios-blue: var(--ios-blue-dark);
+    --ios-green: var(--ios-green-dark);
+    --ios-red: var(--ios-red-dark);
+    --ios-orange: var(--ios-orange-dark);
+    --ios-indigo: var(--ios-indigo-dark);
+    --ios-pink: var(--ios-pink-dark);
+    --ios-teal: var(--ios-teal-dark);
+    --ios-nav: var(--ios-nav-dark);
+    --ios-studio: var(--ios-studio-dark);
+  }
+}
+
+html.dark {
+  --ios-bg: var(--ios-bg-dark);
+  --ios-card: var(--ios-card-dark);
+  --ios-secondary: var(--ios-secondary-dark);
+  --ios-tertiary: var(--ios-tertiary-dark);
+  --ios-ink: var(--ios-ink-dark);
+  --ios-muted: var(--ios-muted-dark);
+  --ios-sep: var(--ios-sep-dark);
+  --ios-blue: var(--ios-blue-dark);
+  --ios-green: var(--ios-green-dark);
+  --ios-red: var(--ios-red-dark);
+  --ios-orange: var(--ios-orange-dark);
+  --ios-indigo: var(--ios-indigo-dark);
+  --ios-pink: var(--ios-pink-dark);
+  --ios-teal: var(--ios-teal-dark);
+  --ios-nav: var(--ios-nav-dark);
+  --ios-studio: var(--ios-studio-dark);
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    --ios-bg: light-dark(var(--ios-bg-light), var(--ios-bg-dark));
+    --ios-card: light-dark(var(--ios-card-light), var(--ios-card-dark));
+    --ios-secondary: light-dark(var(--ios-secondary-light), var(--ios-secondary-dark));
+    --ios-tertiary: light-dark(var(--ios-tertiary-light), var(--ios-tertiary-dark));
+    --ios-ink: light-dark(var(--ios-ink-light), var(--ios-ink-dark));
+    --ios-muted: light-dark(var(--ios-muted-light), var(--ios-muted-dark));
+    --ios-sep: light-dark(var(--ios-sep-light), var(--ios-sep-dark));
+    --ios-blue: light-dark(var(--ios-blue-light), var(--ios-blue-dark));
+    --ios-green: light-dark(var(--ios-green-light), var(--ios-green-dark));
+    --ios-red: light-dark(var(--ios-red-light), var(--ios-red-dark));
+    --ios-orange: light-dark(var(--ios-orange-light), var(--ios-orange-dark));
+    --ios-indigo: light-dark(var(--ios-indigo-light), var(--ios-indigo-dark));
+    --ios-pink: light-dark(var(--ios-pink-light), var(--ios-pink-dark));
+    --ios-teal: light-dark(var(--ios-teal-light), var(--ios-teal-dark));
+    --ios-nav: light-dark(var(--ios-nav-light), var(--ios-nav-dark));
+    --ios-studio: light-dark(var(--ios-studio-light), var(--ios-studio-dark));
+  }
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--ios-studio);
+  color: var(--ios-ink);
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (max-width: 639px) {
+  html,
+  body {
+    background-color: var(--ios-bg);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Native <dialog> bottom-sheet containment & spring animation */
+dialog.ios-sheet-dialog {
+  border: none;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  max-width: 100%;
+  max-height: 100%;
+  overscroll-behavior: contain;
+}
+
+dialog.ios-sheet-dialog[open] {
+  display: flex;
+}
+
+.ios-sheet-panel {
+  transform: translateY(0);
+  opacity: 1;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+}
+
+@starting-style {
+  .ios-sheet-panel {
+    transform: translateY(36px);
+    opacity: 0;
+  }
+}
+
+.ios-fade-panel {
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+
+@starting-style {
+  .ios-fade-panel {
+    opacity: 0;
+  }
+}

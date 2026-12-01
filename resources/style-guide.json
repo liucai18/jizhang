@@ -1,0 +1,48 @@
+{
+  "theme": {
+    "colors": {
+      "iosBlue": "#007AFF",
+      "iosBlueDark": "#0A84FF",
+      "iosGreen": "#34C759",
+      "iosGreenDark": "#30D158",
+      "iosRed": "#FF3B30",
+      "iosRedDark": "#FF453A",
+      "iosOrange": "#FF9500",
+      "iosIndigo": "#5856D6",
+      "iosPink": "#FF2D55",
+      "iosTeal": "#32ADE6",
+      "background": {
+        "light": "#F2F2F7",
+        "dark": "#000000"
+      },
+      "surface": {
+        "light": "#FFFFFF",
+        "dark": "#1C1C1E",
+        "secondaryLight": "#F3F3F8",
+        "secondaryDark": "#2C2C2E"
+      },
+      "text": {
+        "primaryLight": "#000000",
+        "primaryDark": "#FFFFFF",
+        "secondaryLight": "#8E8E93",
+        "secondaryDark": "#8E8E93"
+      }
+    },
+    "typography": {
+      "sans": [
+        "-apple-system",
+        "BlinkMacSystemFont",
+        "SF Pro Display",
+        "SF Pro Text",
+        "PingFang SC",
+        "Inter",
+        "sans-serif"
+      ]
+    },
+    "borderRadius": {
+      "card": "20px",
+      "sheet": "28px",
+      "pill": "9999px"
+    }
+  }
+}
